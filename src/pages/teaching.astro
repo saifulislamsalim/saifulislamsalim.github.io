@@ -12,7 +12,9 @@ import { profile } from '../data/profile';
   </Section>
 
   <Section title="Professional service" eyebrow="Peer review">
-    <p class="muted">Reviewer</p>
+    <p class="muted">Program committee</p>
+    <ul>{profile.services.programCommittee.map(s => <li>{s}</li>)}</ul>
+    <p class="muted" style="margin-top:1rem">Reviewer</p>
     <ul>{profile.services.reviewer.map(s => <li>{s}</li>)}</ul>
     <p class="muted" style="margin-top:1rem">Sub-reviewer</p>
     <ul>{profile.services.subReviewer.map(s => <li>{s}</li>)}</ul>

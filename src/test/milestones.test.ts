@@ -26,6 +26,11 @@ describe('pubToMilestone', () => {
     expect(m.href).toBeUndefined();
   });
 
+  it('anchors to the first of the given month when month is set', () => {
+    const m = pubToMilestone(pub({ year: 2026, month: 10 }));
+    expect(m.date).toEqual(new Date('2026-10-01'));
+  });
+
   it('uses the given venue as detail', () => {
     const m = pubToMilestone(pub({ venue: 'Scientific Reports, Nature', year: 2025 }));
     expect(m.detail).toContain('Scientific Reports, Nature');

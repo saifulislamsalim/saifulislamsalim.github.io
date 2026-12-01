@@ -23,7 +23,7 @@ export function pubToMilestone(pub: Publication): Milestone {
   if (pub.status === 'under-review') detailParts.push('(under review)');
   if (pub.award) detailParts.push(pub.award);
   return {
-    date: new Date(Date.UTC(pub.year, 0, 1)),
+    date: new Date(Date.UTC(pub.year, (pub.month ?? 1) - 1, 1)),
     kind: 'news',
     title: pub.title,
     detail: detailParts.join(' · '),

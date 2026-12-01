@@ -6,8 +6,9 @@ authors:
   - "Haris Riaz"
   - "Marvin J. Slepian"
   - "Mihai Surdeanu"
-venue: "ACL (Under Review)"
+venue: "ACL Rolling Review (ARR), October cycle"
 year: 2026
+month: 10
 type: "conference"
 tags: ["nlp", "llm", "biomedical", "interpretability"]
 status: "under-review"

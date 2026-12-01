@@ -1,11 +1,11 @@
 export const profile = {
   name: { full: 'Saiful Islam Salim', first: 'Saiful Islam', last: 'Salim' },
   role: 'PhD Candidate, Computer Science — University of Arizona',
-  bio: 'I work at the intersection of natural language processing, machine learning, and security — building language models whose reasoning can be traced and whose misuse can be anticipated.',
+  bio: 'I build language models whose reasoning can be checked — trustworthy, verifiable reasoning for biomedicine that supports safe, auditable clinical decision support and public health analytics.',
   // Rendered with set:html in Hero.astro so the adviser links work — keep any
   // markup here to simple <a> tags.
   about: [
-    'Hello! I\'m Saiful Islam Salim, a PhD candidate in Computer Science at the <a href="https://www.arizona.edu/" target="_blank" rel="noopener noreferrer">University of Arizona</a>, advised by <a href="https://surdeanu.cs.arizona.edu/mihai/" target="_blank" rel="noopener noreferrer">Prof. Mihai Surdeanu</a>. I work at the intersection of natural language processing, machine learning, and security. Through my research, I aim to build language models we can trust: models whose reasoning can be traced and whose misuse can be anticipated and blunted.',
+    'Hello! I\'m Saiful Islam Salim, a PhD candidate in Computer Science at the <a href="https://www.arizona.edu/" target="_blank" rel="noopener noreferrer">University of Arizona</a>, advised by <a href="https://surdeanu.cs.arizona.edu/mihai/" target="_blank" rel="noopener noreferrer">Prof. Mihai Surdeanu</a>. My research is on trustworthy, verifiable reasoning in large language models for biomedicine. I want models whose conclusions can be traced, step by step, to the evidence behind them, so that clinicians and public health analysts can check a model\'s reasoning before acting on it. I have also worked on the security side of language models, including adversarial methods that make LLM-assisted cheating harder.',
     'Before Arizona, I completed my bachelor\'s and master\'s in Computer Science and Engineering at <a href="https://www.buet.ac.bd/" target="_blank" rel="noopener noreferrer">BUET</a>, advised by <a href="https://sites.google.com/site/abmalimalislam/home" target="_blank" rel="noopener noreferrer">Prof. A. B. M. Alim Al Islam</a>. There I built low-cost sensing systems and traffic simulation tools for real-world problems in developing countries.',
     'Outside research, I love traveling and playing cricket.',
   ],
@@ -32,7 +32,7 @@ export const profile = {
   ],
   experience: [
     { org: 'The University of Arizona', role: 'Research Assistant, Department of Computer Science',
-      period: 'Fall 2021 – Present', detail: 'Research Assistant terms: Fall 2022, Fall 2023.' },
+      period: 'Fall 2022, Fall 2023, Fall 2026', detail: 'Graduate Research Assistant.' },
     { org: 'The University of Arizona', role: 'Teaching Assistant, Department of Computer Science',
       period: '2021 – Present', detail: 'See Teaching page.' },
     { org: 'Bangladesh University of Engineering and Technology', role: 'Research Assistant at NeC Lab, Dept. of CSE',
@@ -51,7 +51,8 @@ export const profile = {
       semesters: ['Fall 2025'], descriptor: 'Client/server web application development.' },
   ],
   services: {
-    reviewer: ["USENIX Artifact Evaluation '22, '23", "EMNLP '24", "NeurIPs '25"],
+    programCommittee: ["Reliable ML from Unreliable Data Workshop, NeurIPS '25"],
+    reviewer: ["ACL Rolling Review (EMNLP '24, NAACL '25)", "NeurIPS '25 Workshop (Reliable ML from Unreliable Data)", "USENIX Artifact Evaluation '22, '23"],
     subReviewer: ["NDSS '22, '23", "PoPETs '22", "USENIX '23", "IEEE S&P '24", "ICLR '26"],
   },
   awards: [
@@ -95,7 +96,7 @@ export const profile = {
   ],
   researchAreas: [
     { name: 'Natural Language Processing', tags: ['nlp','llm'],
-      blurb: 'Mechanistic interpretability and reasoning in language models — multihop biomedical reasoning (PathwayLM) and the robustness/security of LLM tools (impeding LLM-assisted cheating).' },
+      blurb: 'Verifiable reasoning in language models for biomedicine — multihop reasoning over mechanistic pathways (PathwayLM) — and the robustness/security of LLM tools (impeding LLM-assisted cheating).' },
     { name: 'Machine Learning', tags: ['ml','security'],
       blurb: 'Applied ML for safety and low-resource settings, including adversarial perturbations that degrade LLM-assisted cheating while remaining human-legible.' },
     { name: 'Computer Networks & Security', tags: ['networks','security','iot'],

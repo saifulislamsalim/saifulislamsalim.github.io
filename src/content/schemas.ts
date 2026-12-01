@@ -8,6 +8,8 @@ export const publicationsSchema = z.object({
   authors: z.array(z.string()).min(1),
   venue: z.string(),
   year: z.coerce.number().int().min(1900).max(2100),
+  // Optional month (1–12) for the timeline date; omitted entries anchor to January.
+  month: z.coerce.number().int().min(1).max(12).optional(),
   type: pubKind.default('conference'),
   url: z.string().url().optional(),
   pdf: z.string().optional(),
@@ -18,7 +20,7 @@ export const publicationsSchema = z.object({
   order: z.coerce.number().int().nonnegative().default(999),
 });
 
-export const eventKind = z.enum(['award', 'talk', 'education', 'service', 'news']);
+export const eventKind = z.enum(['award', 'talk', 'education', 'service', 'news', 'funding', 'media']);
 
 export const eventsSchema = z.object({
   date: z.coerce.date(),

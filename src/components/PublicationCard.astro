@@ -6,7 +6,8 @@ import type { Publication } from '../content/schemas';
 interface Props { pub: Publication; }
 const { pub } = Astro.props;
 const ME = 'Saiful Islam Salim';
-const authors = pub.authors.map(a => a === ME ? `<b>${a}</b>` : a).join(', ');
+// Bold own name, keeping any equal-contribution star outside the bold.
+const authors = pub.authors.map(a => (a === ME || a === `${ME}*`) ? a.replace(ME, `<b>${ME}</b>`) : a).join(', ');
 const yearStr = String(pub.year);
 const venueLine = [pub.venue, yearStr].filter(Boolean).join(' · ');
 ---

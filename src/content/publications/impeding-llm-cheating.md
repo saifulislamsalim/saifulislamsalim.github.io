@@ -1,9 +1,10 @@
 ---
 title: "Impeding LLM-assisted Cheating in Introductory Programming Assignments via Adversarial Perturbation"
 authors:
-  - "Saiful Islam Salim"
-  - "Rubin Yuchan Yang"
-  - "Alexander E. Cooper"
+  - "Saiful Islam Salim*"
+  - "Rubin Yuchan Yang*"
+  - "Alexander E. Cooper*"
+  - "Suryashree Ray"
   - "Saumya Debray"
   - "Sazzadur Rahaman"
 venue: "EMNLP 2024, Miami"

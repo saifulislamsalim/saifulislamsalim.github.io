@@ -3,6 +3,7 @@ import { path } from '../utils/paths';
 
 const KIND_LABEL: Record<string, string> = {
   award: 'Award', talk: 'Talk', education: 'Education', service: 'Service', news: 'Publication',
+  funding: 'Funding', media: 'Media',
 };
 interface Props { milestone: { date: Date; kind: string; title: string; detail?: string; href?: string; pinned?: boolean; }; }
 const { milestone: m } = Astro.props;

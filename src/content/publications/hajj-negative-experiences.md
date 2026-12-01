@@ -10,7 +10,7 @@ authors:
   - "Mainul Hossain"
   - "Nafisa Islam"
   - "Aaiyeesha Mostak"
-  - "Shihabul"
+  - "Md Shihabul Islam"
   - "Md. Masum Mushfiq"
   - "A.B.M. Alim Al Islam"
 venue: "Heliyon, Elsevier — Q1, IF 4.0"

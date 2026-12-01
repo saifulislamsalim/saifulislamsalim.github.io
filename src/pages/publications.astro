@@ -13,10 +13,16 @@ const conf = all.filter(p => p.type === 'conference');
 const jour = all.filter(p => p.type === 'journal');
 const post = all.filter(p => p.type === 'poster');
 
-const countOf = (a: Publication[]) => `${a.length}`;
+// Counts cover published work only; under-review papers are tallied separately.
+const published = (a: Publication[]) => a.filter(p => p.status === 'published').length;
+const underReview = all.filter(p => p.status === 'under-review').length;
+const counts = [
+  `${published(conf)} conference`, `${published(jour)} journal`, `${published(post)} poster`,
+  ...(underReview ? [`${underReview} under review`] : []),
+].join(' · ');
 ---
 <BaseLayout title="Publications — Saiful Islam Salim" current="publications">
-  <Section title="Publications" eyebrow={`${countOf(conf)} conference · ${countOf(jour)} journal · ${countOf(post)} poster`} />
+  <Section title="Publications" eyebrow={counts} />
 
   <Section title="Conference" eyebrow="Full papers">
     <PublicationList pubs={conf} />
